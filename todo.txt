@@ -1,0 +1,11 @@
+Rodney
+trailer 
+money
+Nia
+truck
+police
+
+
+TODO
+    When an NPC sees you, it says something to you.
+    
