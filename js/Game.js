@@ -9,6 +9,15 @@ class Game{
 		setInterval(this.loop.go(), Config.loop_interval_timing);
 	}
 
+	fetch_npc_by_name(name){
+		for (let npc of this.npcs){
+			if (npc.name == name){
+				return npc;
+			}
+		}
+		return null;
+	}
+
 	fetch_all_npcs_in_room(room){
 		let npcs_in_room = [];
 		for (let id in this.npcs){

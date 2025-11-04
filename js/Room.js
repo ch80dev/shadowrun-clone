@@ -50,8 +50,6 @@ class Room {
         for (let id of npcs){            
             let npc = game.npcs[id];
             if (npc.x == x && npc.y == y){
-                            console.log(npc, x, y);
-
                 return npc;
             }
         }

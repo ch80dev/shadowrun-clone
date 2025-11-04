@@ -8,4 +8,4 @@ police
 
 TODO
     When an NPC sees you, it says something to you.
-    
+    remove game assignment code from ui class
